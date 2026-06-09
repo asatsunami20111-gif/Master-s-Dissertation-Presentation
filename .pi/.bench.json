@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "type": "skill",
+      "name": "svelte-code-writer",
+      "source": "/home/zack/.pi/agent/bench/skills/svelte-code-writer",
+      "target": ".pi/skills/svelte-code-writer",
+      "mode": "symlink",
+      "status": "enabled"
+    },
+    {
+      "type": "skill",
+      "name": "svelte-core-bestpractices",
+      "source": "/home/zack/.pi/agent/bench/skills/svelte-core-bestpractices",
+      "target": ".pi/skills/svelte-core-bestpractices",
+      "mode": "symlink",
+      "status": "enabled"
+    },
+    {
+      "type": "skill",
+      "name": "impeccable",
+      "source": "/home/zack/.pi/agent/bench/skills/impeccable",
+      "target": ".pi/skills/impeccable",
+      "mode": "symlink",
+      "status": "enabled"
+    }
+  ]
+}
