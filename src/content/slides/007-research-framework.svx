@@ -1,0 +1,22 @@
+---
+title: "A framework for evaluating innovation"
+kicker: "Research method"
+layout: "closing"
+accent: "cyan"
+order: 7
+source: "presentation-reference.pdf#page=7"
+figures:
+  - label: "Figure 5: Cluster map of biomass-based textile companies by sustainability performance"
+    image: "biomass-company-sustainability-cluster-map.png"
+    alt: "Heatmap cluster map comparing biomass-based textile companies across circularity, transparency, end of life, local and regional support, biodiversity ecology, and chemical usage scores."
+---
+
+# A framework for evaluating innovation
+
+The research profiled 50+ biomass textile companies through predetermined identifiers.
+
+Profiles covered process, claims, development stage, circularity, market integration, risks, and environmental, economic, and social impacts.
+
+The framework evaluated circularity, end-of-life pathways, transparency, chemical intensity, ecological impact, and regional integration.
+
+Companies were contacted for samples and documentation, creating a pathway from desk research to evidence checking.

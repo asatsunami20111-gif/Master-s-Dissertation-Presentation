@@ -1,0 +1,23 @@
+---
+title: "Mapping biomass textile companies"
+kicker: "Company analysis"
+layout: "evidence"
+accent: "cyan"
+order: 6
+source: "presentation-reference.pdf#page=6"
+figures:
+  - label: "Figure 11: Spider maps of novel textile company sustainability strategies"
+    image: "company-network-circularity-resource-efficiency.png"
+    alt: "Network map centred on circularity, close loop mindset, and resource efficiency, connecting textile companies to sustainability strategy themes."
+  - label: "Figure 12: Hierarchical clustering dendrogram showing similarity relationships between biomass-textile companies"
+    image: "biomaterial-company-hierarchical-clustering-dendrogram.png"
+    alt: "Hierarchical clustering dendrogram of biomaterial companies, showing similarity relationships by Euclidean distance."
+---
+
+# Mapping biomass textile companies
+
+Over **50 companies** developing biomass-based textiles were identified and assessed with an original sustainability and transparency rubric.
+
+Comparative mapping showed relationships between company strategies, development stages, and sustainability profiles.
+
+The analysis made transparency visible as a key condition for circular transition work.

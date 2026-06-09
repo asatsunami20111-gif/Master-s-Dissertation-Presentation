@@ -1,0 +1,18 @@
+---
+title: "Biomass-based fibres and the TDPP"
+kicker: "Integrated solution"
+layout: "split"
+accent: "cyan"
+order: 4
+source: "presentation-reference.pdf#page=4"
+---
+
+# Biomass-based fibres and the Textile Digital Product Passport
+
+**Biomass-based textiles** use renewable biological sources as core feedstock.
+
+Examples include organic waste, agricultural plant matter, food by-products, fungi, and insects.
+
+These fibres can reduce resource depletion, chemical pollution, carbon burden, biodiversity loss, and end-of-life impact.
+
+The TDPP adds the missing information layer: a way to structure, compare, and communicate material evidence across circular value chains.

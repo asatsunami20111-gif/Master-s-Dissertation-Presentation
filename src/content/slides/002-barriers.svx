@@ -1,0 +1,18 @@
+---
+title: "How do we address these barriers?"
+kicker: "Problem framing"
+layout: "evidence"
+accent: "cyan"
+order: 2
+source: "presentation-reference.pdf#page=2"
+---
+
+# How do we address these barriers?
+
+Progress starts with scrutiny of fibre sources, production chains, and product end-of-life outcomes.
+
+Synthetic fibres and raw cotton continue to dominate despite their environmental consequences.
+
+Garment volumes now exceed demand, while non-biodegradable products are seldom recycled.
+
+When this is combined with opaque production chains and minimal corporate disclosure, the result is a structure that normalises environmental harm.

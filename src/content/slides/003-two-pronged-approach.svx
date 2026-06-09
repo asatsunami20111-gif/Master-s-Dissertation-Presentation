@@ -1,0 +1,19 @@
+---
+title: "A two-pronged approach"
+kicker: "Strategic response"
+layout: "process"
+accent: "cyan"
+order: 3
+source: "presentation-reference.pdf#page=3"
+---
+
+# A two-pronged approach
+
+Material innovation and transparency systems need to develop together.
+
+1. Build viable alternatives to staple fibres.
+2. Communicate product information in credible, accessible ways.
+
+Alternative materials must balance circularity, ethics, comfort, performance, aesthetics, and affordability.
+
+Even when a fibre is technically promising, impact is limited if people cannot understand or trust the evidence behind it.

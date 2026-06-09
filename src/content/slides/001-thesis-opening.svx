@@ -1,0 +1,22 @@
+---
+title: "The next steps for circular fashion design"
+kicker: "Master's thesis"
+layout: "evidence"
+accent: "cyan"
+order: 1
+source: "presentation-reference.pdf#page=1"
+---
+
+# The next steps for circular fashion design
+
+## Biomass-based textiles and the Textile Digital Product Passport
+
+Fashion textiles are a critical site of environmental and social intervention.
+
+> The industry's contribution to global greenhouse gas emissions is estimated at roughly **8–10%**.
+> — Berg et al., 2020
+
+Two barriers shaped the project:
+
+1. Wasteful, pollutive, and consumptive fibre sources.
+2. Opaque supply chains that hide environmental and social costs.

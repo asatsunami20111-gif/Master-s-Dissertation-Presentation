@@ -1,0 +1,25 @@
+---
+title: "Performance data for Digital Product Passports"
+kicker: "Testing and implementation"
+layout: "evidence"
+accent: "cyan"
+order: 5
+source: "presentation-reference.pdf#page=5"
+figures:
+  - label: "Figure 9: Statistical analysis of comfort data (MiniTab)"
+    image: "smoothness-residual-plots-minitab.png"
+    alt: "Four residual plots for smoothness, including normal probability, residuals versus fits, histogram, and residuals versus order."
+  - label: "Figure 10: Orange Tree Fibre hand-feel and skin discomfort radar charts"
+    image: "orange-tree-fibre-comfort-radar-charts.png"
+    alt: "Two radar charts comparing Orange Tree Fibre Fabric with an average for hand feel and skin discomfort measures."
+---
+
+# Performance data for Digital Product Passports
+
+Initial company analysis found a recurring barrier: sustainability data is fragmented and hard to compare.
+
+The dissertation connects comfort-oriented TDPPs with material performance testing and company-level sustainability assessment.
+
+Datasets included compression, roughness, composition, liquid transport, air permeation, and thermal transfer.
+
+The result is a scoring matrix that supports direct cross-material comparison while keeping evidence quality visible.
