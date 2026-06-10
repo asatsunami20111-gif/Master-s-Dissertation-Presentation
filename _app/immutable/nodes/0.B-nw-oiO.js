@@ -1,0 +1,1 @@
+import{P as e,_ as t,f as n,g as r,q as i}from"../chunks/DMaL4Ng2.js";import"../chunks/xihTtKlq.js";var a=i({prerender:()=>!0,trailingSlash:()=>o}),o=`always`;function s(i,a){var o=t();n(e(o),()=>a.children),r(i,o)}export{s as component,a as universal};
